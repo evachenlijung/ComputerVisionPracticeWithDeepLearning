@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+tqdm
+timm
+albumentations
+matplotlib
+pandas
+pycocotools
+scikit-learn

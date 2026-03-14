@@ -1,0 +1,13 @@
+path: drone
+
+train: images/train
+val: images/val
+test: images/test 
+
+nc: 4
+
+names:
+  0: car
+  1: hov
+  2: person
+  3: motorcycle

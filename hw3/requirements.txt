@@ -1,0 +1,13 @@
+tensorflow
+scikit-learn
+xgboost
+pandas
+tqdm
+tensorboardX
+tensorboard
+opencv-python
+pillow
+scipy
+numpy
+matplotlib
+pytorch_fid
